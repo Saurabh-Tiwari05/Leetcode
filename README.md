@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0002-add-two-numbers) |
+| [0507-perfect-number](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0507-perfect-number) |
 | [0556-next-greater-element-iii](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0556-next-greater-element-iii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1903-largest-odd-number-in-string](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/1903-largest-odd-number-in-string) |
