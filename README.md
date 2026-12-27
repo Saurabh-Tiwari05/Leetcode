@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0733-flood-fill) |
 | [0897-increasing-order-search-tree](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0897-increasing-order-search-tree) |
 ## Binary Tree
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0112-path-sum) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0733-flood-fill) |
 ## Binary Search Tree
 |  |
@@ -301,4 +303,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Union-Find
+|  |
+| ------- |
+| [0684-redundant-connection](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0684-redundant-connection) |
+## Graph Theory
+|  |
+| ------- |
+| [0684-redundant-connection](https://github.com/Saurabh-Tiwari05/Leetcode/tree/master/0684-redundant-connection) |
 <!---LeetCode Topics End-->
